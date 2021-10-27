@@ -39,6 +39,7 @@ The start-up sequence as explained in the report does not seem to work. I'll hav
 1. SSH into the raspberry Pi
 2. Bash > T1R2
 3. Run scripts: robotTester.py & actionTranslator.py
+
 Running scripts:
 1. Bash
 2. cd create_ws
