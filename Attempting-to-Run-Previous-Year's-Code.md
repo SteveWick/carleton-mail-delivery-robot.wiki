@@ -35,3 +35,12 @@ It is unclear what the necessary scripts are.
 
 The start-up sequence as explained in the report does not seem to work. I'll have to begin from scratch and work through the code to determine how and which scripts are needed to run.
 
+### Create 1 basics
+1. SSH into the raspberry Pi
+2. Bash > T1R2
+3. Run scripts: robotTester.py & actionTranslator.py
+Running scripts:
+1. Bash
+2. cd create_ws
+3. source devel_isolated/setup.bash
+4. rosrun roomba script_name.py
