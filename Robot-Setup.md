@@ -7,13 +7,13 @@ https://www.raspberrypi.com/software/
 2. Add a conf file to enable wifi (Without having to conect a monitor) 
 Create a file named: wpa_supplicant.conf
 And add the following:
-`country=US`
-`ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
-`update_config=1`
+> country=US
+> ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+> update_config=1
 
-`network={`
-`scan_ssid=1`
-`ssid="your_wifi_ssid"`
-`psk="your_wifi_password"`
-`}`
+> network={
+> scan_ssid=1
+> ssid="your_wifi_ssid"
+> psk="your_wifi_password"
+> }
 
