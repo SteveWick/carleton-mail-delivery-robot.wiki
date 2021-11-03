@@ -20,9 +20,28 @@ psk="your_wifi_password"
 </pre>
 
 # Setting up ROS
+Install ROS and create a catkin workspace
 http://wiki.ros.org/noetic/Installation/Ubuntu
 
 ### Required packages
+Clone the following repository
 * https://github.com/AutonomyLab/create_robot
+
+# Running ROS
+The current method for running the scripts on the robot involves starting the create_autonomy package with create1.launch or create2.launch in on a terminal. Then opening several more terminals to launch all the other scripts.
+
+The basic steps are:
+1. ssh into pi (ssh pi@10.0.0.xxx)
+2. bash
+3. T1R2
+To run additional scripts:
+1. ssh into pi (ssh pi@10.0.0.xxx)
+2. bash
+3. cd create_ws
+4. source devel_isolated/setup.bash
+5. rosrun roomba script_name.py
+
+### Improvements
+To streamline this process we will create a signal roslaunch file that will launch the nodes from all necessary packages at once. Roslaunch files can access nodes from multiple packages and this only requires a single terminal and single command to start.
 
 
