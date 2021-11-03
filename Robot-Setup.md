@@ -34,6 +34,7 @@ The basic steps are:
 1. ssh into pi (ssh pi@10.0.0.xxx)
 2. bash
 3. T1R2
+
 To run additional scripts:
 1. ssh into pi (ssh pi@10.0.0.xxx)
 2. bash
