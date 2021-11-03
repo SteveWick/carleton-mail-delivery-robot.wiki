@@ -1,4 +1,4 @@
-This page will be a running set-up guide for the robot. Steps will be added as the project progresses.
+This page will be a running set-up guide for the robot. Steps will be added as the project progresses. A goal is to automate as much of this setup as possible.
 
 # Setting up the pi
 https://www.raspberrypi.com/software/
