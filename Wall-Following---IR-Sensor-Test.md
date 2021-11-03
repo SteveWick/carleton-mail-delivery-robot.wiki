@@ -30,3 +30,6 @@ With a wall 76cm away from the sensors at an approximate 90° angle, the measure
 ![](https://i.imgur.com/ot3wzpy.png)
 
 The distance calulations are under half the actual distance, it's clear that the measurements are no longer correct much past 30cm.
+
+# Conclusion
+It appears the sensors are useable within approximately 30-50cm of the wall. Beyond that, the distance is not accurate. For best results, we may want the robot to maintain around 15cm from the wall at all times. When the robot was over 50cm from the wall, it read ~25-30cm. If we maintain 15cm from the wall and have the robot search for the wall when it exceeds this distance, it may work fine.
