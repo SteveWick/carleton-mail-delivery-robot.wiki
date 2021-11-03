@@ -3,7 +3,7 @@
 2. rosrun roomba IRDistanceCalc.py
 
 # Test #1
-With a large plank plank placed 30cm away from the sensors, the measurements recorded were:
+With a large plank plank placed 30cm away from the sensors at an approximate 90° angle, the measurements recorded were:
 
 ![30cm](https://i.imgur.com/DlXqlzg.png)
 
