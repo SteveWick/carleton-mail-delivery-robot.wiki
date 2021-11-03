@@ -23,7 +23,7 @@ With a wall 23cm away from the sensors at an approximate 45° angle, the measure
 
 The distance calculations were all well within 10% of the actual value, the angle measurements ranged from 54° to 57°. This could be used to determine a turn in the wall that the robot is following.
 
-# Test #3
+# Test #4
 
 With a wall 76cm away from the sensors at an approximate 90° angle, the measurements recorded were:
 
