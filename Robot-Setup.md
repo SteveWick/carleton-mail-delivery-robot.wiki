@@ -20,6 +20,7 @@ psk="your_wifi_password"
 </pre>
 
 # Setting up ROS
+http://wiki.ros.org/noetic/Installation/Ubuntu
 
 ### Required packages
 * https://github.com/AutonomyLab/create_robot
