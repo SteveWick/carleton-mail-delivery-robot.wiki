@@ -19,3 +19,9 @@ psk="your_wifi_password"
 }
 <\pre>
 
+# Setting up ROS
+
+### Required packages
+* https://github.com/AutonomyLab/create_robot
+
+
