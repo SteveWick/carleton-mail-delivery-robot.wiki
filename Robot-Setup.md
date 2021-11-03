@@ -17,7 +17,7 @@ scan_ssid=1
 ssid="your_wifi_ssid"
 psk="your_wifi_password"
 }
-<\pre>
+</pre>
 
 # Setting up ROS
 
