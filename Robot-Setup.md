@@ -43,6 +43,6 @@ To run additional scripts:
 5. rosrun roomba script_name.py
 
 ### Improvements
-To streamline this process we will create a signal roslaunch file that will launch the nodes from all necessary packages at once. Roslaunch files can access nodes from multiple packages and this only requires a single terminal and single command to start.
+To streamline this process we will create a single roslaunch file that will launch the nodes from all necessary packages at once. Roslaunch files can access nodes from multiple packages and this only requires a single terminal and single command to start.
 
 
