@@ -21,7 +21,8 @@ psk="your_wifi_password"
 
 # Setting up ROS
 Install ROS and create a catkin workspace with Melodic
-http://wiki.ros.org/melodic/Installation/Ubuntu
+
+http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Melodic%20on%20the%20Raspberry%20Pi
 
 ### Required packages
 Clone the following repository
