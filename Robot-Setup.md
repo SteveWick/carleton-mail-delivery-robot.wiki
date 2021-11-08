@@ -20,8 +20,8 @@ psk="your_wifi_password"
 </pre>
 
 # Setting up ROS
-Install ROS and create a catkin workspace
-http://wiki.ros.org/noetic/Installation/Ubuntu
+Install ROS and create a catkin workspace with Melodic
+http://wiki.ros.org/melodic/Installation/Ubuntu
 
 ### Required packages
 Clone the following repository
