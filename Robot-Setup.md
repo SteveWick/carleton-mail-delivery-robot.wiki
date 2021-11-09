@@ -24,6 +24,10 @@ Install ROS and create a catkin workspace with Melodic
 
 http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Melodic%20on%20the%20Raspberry%20Pi
 
+Libcreate is also needed since we're using Melodic
+
+https://github.com/autonomylab/libcreate
+
 ### Required packages
 Clone the following repository
 * https://github.com/AutonomyLab/create_robot
