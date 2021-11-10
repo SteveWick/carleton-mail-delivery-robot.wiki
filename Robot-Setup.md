@@ -29,6 +29,10 @@ http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Melodic%20on%20the%20Raspberry
 Clone the following repository
 * https://github.com/AutonomyLab/create_robot
 
+(Optional?)
+* https://github.com/ros-drivers/joystick_drivers
+* https://github.com/ros-teleop/teleop_twist_joy
+
 Libcreate is also needed since we're using Melodic
 
 https://github.com/autonomylab/libcreate
