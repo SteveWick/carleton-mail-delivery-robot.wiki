@@ -1,6 +1,6 @@
 # Raspberry Pi Setup
 
-1. Using the raspberry imager, set up an SD card with `ubuntu server 20.04 64 bit`
+1. Using the raspberry imager, set up an SD card with `Ubuntu 18.04.4 LTS ` **It must be 18.04.**
 
 
 # ROS Setup
