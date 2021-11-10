@@ -24,6 +24,11 @@ Install ROS and create a catkin workspace with Melodic
 
 http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Melodic%20on%20the%20Raspberry%20Pi
 
+Issues
+
+* keyserver cannot be found https://github.com/IntelRealSense/librealsense/issues/9506
+* Replace python-rosdep with python3-rosdep wherever listed
+
 
 ### Required packages
 Clone the following repository
