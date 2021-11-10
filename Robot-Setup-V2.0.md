@@ -20,3 +20,7 @@ ssid="your_wifi_ssid"
 psk="your_wifi_password"
 }
 </pre>
+
+# ROS Setup
+
+http://wiki.ros.org/melodic/Installation/Ubuntu
