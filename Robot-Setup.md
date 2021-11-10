@@ -33,9 +33,9 @@ Libcreate is also needed since we're using Melodic
 
 https://github.com/autonomylab/libcreate
 
-* ### Python Libraries
+### Python Libraries
 
-Adafruit_ADS1x15
+* Adafruit_ADS1x15
 
 # Running ROS
 The current method for running the scripts on the robot involves starting the create_autonomy package with create1.launch or create2.launch in on a terminal. Then opening several more terminals to launch all the other scripts.
