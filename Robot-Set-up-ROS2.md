@@ -12,3 +12,7 @@ https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html
 
 https://github.com/AutonomyLab/create_robot/tree/foxy
 
+
+Enable i2c
+
+https://askubuntu.com/questions/1273700/enable-spi-and-i2c-on-ubuntu-20-04-raspberry-pi
