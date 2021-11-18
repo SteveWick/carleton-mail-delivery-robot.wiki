@@ -29,6 +29,7 @@ Run the following command after installing:
 
 (https://github.com/AutonomyLab/create_robot/tree/foxy)
 
+Note: When running "rosdep install ...", if there is ROS distro not set error, add the flag "--rosdistro foxy" to the command
 
 Enable i2c
 
