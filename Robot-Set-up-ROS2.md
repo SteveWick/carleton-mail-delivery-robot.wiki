@@ -31,6 +31,6 @@ Run the following command after installing:
 
 Note: When running "rosdep install ...", if there is ROS distro not set error, add the flag "--rosdistro foxy" to the command
 
-Enable i2c
+### Enable i2c
 
 https://askubuntu.com/questions/1273700/enable-spi-and-i2c-on-ubuntu-20-04-raspberry-pi
