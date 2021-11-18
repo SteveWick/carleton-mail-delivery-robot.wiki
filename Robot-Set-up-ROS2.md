@@ -42,6 +42,14 @@ Note: When running "rosdep install ...", if there is ROS distro not set error, a
 
 https://askubuntu.com/questions/1273700/enable-spi-and-i2c-on-ubuntu-20-04-raspberry-pi
 
+### Enable serial
+
+Run:
+
+`sudo usermod -a -G dialout $USER`
+
+Then, logout and log user back in. Can also reboot to be sure.
+
 # carleton-mail-delivery-robot Setup
 
 Run the following commands:
