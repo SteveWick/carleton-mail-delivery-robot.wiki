@@ -18,13 +18,14 @@
 
 https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html
 
-Notes:
-Install ros-foxy-ros-base package
+Note: Install ros-foxy-ros-base package
 
 
 ### Get create_autonomy
 
-https://github.com/AutonomyLab/create_robot/tree/foxy
+`sudo apt install python3-rosdep python3-colcon-common-extensions`
+
+(https://github.com/AutonomyLab/create_robot/tree/foxy)
 
 
 Enable i2c
