@@ -2,6 +2,16 @@
 
 1. Using the Raspberry Pi Imager, install Ubuntu Server 20.04.x
 2. SSH is already enabled, login with user:ubuntu, password:ubuntu and change the password.
+3. Run the following commands for basic setup:
+
+`sudo su - root`
+
+`hostnamectl set-hostname <new hostname>`
+
+`adduser robot`
+
+`su - robot`
+
 
 
 # ROS Setup
