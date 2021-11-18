@@ -18,6 +18,10 @@
 
 https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html
 
+Notes:
+Install ros-foxy-ros-base package
+
+
 ### Get create_autonomy
 
 https://github.com/AutonomyLab/create_robot/tree/foxy
