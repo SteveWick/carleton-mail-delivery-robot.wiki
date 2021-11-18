@@ -23,8 +23,6 @@ Note: Install ros-foxy-ros-base package
 
 ### Get create_autonomy
 
-`sudo apt install python3-rosdep python3-colcon-common-extensions`
-
 (https://github.com/AutonomyLab/create_robot/tree/foxy)
 
 
