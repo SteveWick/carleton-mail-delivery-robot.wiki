@@ -24,6 +24,8 @@ Run the following command after installing:
 
 `sudo rosdep init`
 
+`source /opt/ros/foxy/setup.bash` (May need to be run after the init)
+
 
 ### Get create_autonomy
 
