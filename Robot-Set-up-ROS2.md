@@ -20,6 +20,10 @@ https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html
 
 Note: Install ros-foxy-ros-base package
 
+Run the following command after installing:
+
+`sudo rosdep init`
+
 
 ### Get create_autonomy
 
