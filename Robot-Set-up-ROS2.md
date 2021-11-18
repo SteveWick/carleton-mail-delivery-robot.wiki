@@ -50,6 +50,10 @@ Run the following commands:
 
 `git clone https://github.com/autonomylab/create_robot.git`
 
+`sudo apt-get install python3-pip`
+
+`pip3 install Adafruit_ADS1x15`
+
 `cd ~/create_ws`
 
 `colcon build`
