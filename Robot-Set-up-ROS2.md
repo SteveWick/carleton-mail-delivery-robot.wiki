@@ -2,7 +2,10 @@
 
 1. Using the Raspberry Pi Imager, install Ubuntu Server 20.04.x
 2. SSH is already enabled, login with user:ubuntu, password:ubuntu and change the password.
-3. Run the following commands for basic setup:
+
+### Hostname and user
+
+Run the following commands for basic setup:
 
 `sudo su - root`
 
@@ -12,7 +15,9 @@
 
 `su - robot`
 
+### Wifi
 
+https://itsfoss.com/connect-wifi-terminal-ubuntu/
 
 # ROS Setup
 
@@ -36,3 +41,29 @@ Note: When running "rosdep install ...", if there is ROS distro not set error, a
 ### Enable i2c
 
 https://askubuntu.com/questions/1273700/enable-spi-and-i2c-on-ubuntu-20-04-raspberry-pi
+
+# carleton-mail-delivery-robot Setup
+
+Run the following commands:
+
+`cd ~/create_ws/src`
+
+`git clone https://github.com/autonomylab/create_robot.git`
+
+`cd ~/create_ws`
+
+`colcon build`
+
+If anything doesn't work, try running the following two commands:
+
+`source /opt/ros/foxy/setup.bash`
+
+`source ~/create_ws/install/setup.bash`
+
+To launch, use the following command:
+
+`ros2 launch mail_delivery_robot robot.launch.py`
+
+In another terminal, run the captain:
+
+`ros2 run mail_delivery_robot captain`
