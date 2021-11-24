@@ -32,3 +32,5 @@ To scan for Bluetooth devices:
 `bluetoothctl`
 
 `> scan on`
+
+EE:16:86:9A:C2:A8
