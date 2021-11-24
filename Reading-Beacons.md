@@ -1,4 +1,4 @@
-# Software
+## Software
 Install pi-bluetooth:
 
 `sudo apt install pi-bluetooth`
@@ -24,6 +24,8 @@ Reboot:
 Running this command should come up with a device:
 
 `hcitool dev`
+
+## Scanning
 
 To scan for Bluetooth devices:
 
