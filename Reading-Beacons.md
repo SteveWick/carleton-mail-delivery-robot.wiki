@@ -34,3 +34,14 @@ To scan for Bluetooth devices:
 `> scan on`
 
 EE:16:86:9A:C2:A8
+
+## Python
+
+??? In progress
+
+`sudo apt-get install libbluetooth-dev`
+
+`sudo ln -s /usr/lib/aarch64-linux-gnu/libboost_python38.so /usr/lib/libboost_python34.so`
+
+
+
