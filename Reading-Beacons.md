@@ -43,7 +43,7 @@ EE:16:86:9A:C2:A8
 
 `sudo python3 -m pip install gattlib`
 
-The last two may also need to be run before the apt-get install?
+The last two may also need to be run before the apt-get install? Will test further
 
 The following code should now list BLE devices:
 
@@ -58,7 +58,7 @@ for address, name in devices.items():
     print("name: {}, address: {}".format(name, address))
 ```
 
-
+Python scripts using bluetooth need to be run with sudo
 
 
 
