@@ -37,11 +37,30 @@ EE:16:86:9A:C2:A8
 
 ## Python
 
-??? In progress
+`sudo apt-get install bluetooth libbluetooth-dev`
 
-`sudo apt-get install libbluetooth-dev`
+`sudo python3 -m pip install pybluez`
 
-`sudo ln -s /usr/lib/aarch64-linux-gnu/libboost_python38.so /usr/lib/libboost_python34.so`
+`sudo python3 -m pip install gattlib`
+
+The last two may also need to be run before the apt-get install?
+
+The following code should now list BLE devices:
+
+```python
+# bluetooth low energy scan
+from bluetooth.ble import DiscoveryService
+
+service = DiscoveryService()
+devices = service.discover(2)
+
+for address, name in devices.items():
+    print("name: {}, address: {}".format(name, address))
+```
+
+
+
+
 
 
 
