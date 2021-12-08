@@ -60,6 +60,20 @@ for address, name in devices.items():
 
 Python scripts using bluetooth need to be run with sudo
 
+## Bluepy
+
+https://github.com/IanHarvey/bluepy/issues/313
+
+First pip3 install bluepy
+
+Then verify the location of bluepy-helper:
+`find /usr/local/lib -name bluepy-helper`
+
+Then setcap that location with the following:
+
+`sudo setcap 'cap_net_raw,cap_net_admin+eip' /usr/local/lib/python3.8/dist-packages/bluepy/bluepy-helper`
+
+
 
 
 
