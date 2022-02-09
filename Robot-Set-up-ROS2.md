@@ -68,11 +68,12 @@ Run the following commands:
 
 If anything doesn't work, try running the following two commands:
 
+`source /opt/ros/foxy/setup.bash`
 `source ~/create_ws/install/setup.bash`
 
 To launch, use the following command:
 
-`ros2 launch mail_delivery_robot robot.launch.py`
+`ros2 launch mail_delivery_robot robot.launch.py 'robot_model:=CREATE_2'`
 
 In another terminal, run the captain:
 
