@@ -69,6 +69,7 @@ Run the following commands:
 If anything doesn't work, try running the following two commands:
 
 `source /opt/ros/foxy/setup.bash`
+
 `source ~/create_ws/install/setup.bash`
 
 To launch, use the following command:
