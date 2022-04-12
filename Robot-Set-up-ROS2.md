@@ -1,5 +1,7 @@
 # Set-up Raspberry Pi
 
+**It is very important that you use a compatible version of Ubuntu**
+
 1. Using the Raspberry Pi Imager, install Ubuntu Server 20.04.x
 2. SSH is already enabled, login with user:ubuntu, password:ubuntu and change the password.
 
