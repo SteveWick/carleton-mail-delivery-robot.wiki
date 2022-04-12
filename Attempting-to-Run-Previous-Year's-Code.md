@@ -1,5 +1,5 @@
 ### Introduction
-In my effort to investigate the work previously done, I'm walking through appendix A of the report which describes how to run the system on the pi.
+In my effort to investigate the work previously done, I'm walking through appendix A of the 2021 report which describes how to run the system on the pi.
 
 ### Rebuilding the project
 bash>> ‘catkin_make_isolated’
